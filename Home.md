@@ -1,8 +1,5 @@
-Welcome to the ABOUTUS wiki!
+Welcome to the ABOUTZIT wiki!
 ============================
-
-# ABOUTUS
-============
 
 
 
